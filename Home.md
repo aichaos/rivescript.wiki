@@ -10,9 +10,10 @@ See [[How to Contribute]] for guidelines on where you should put your update on 
 
 # Design Patterns
 
-These are universally good tips on how to structure your chatbot's code efficiently.
+These are universally good tips on how to structure your chatbot's code efficiently. These include programming language example sources for the application side of a RiveScript bot, but their lessons are applicable to all implementations of RiveScript.
 
 * [[Make a Single Shared Bot Instance]] - Instead of writing an app that has to completely load your RiveScript bot from scratch on every request, consider using one shared global instance that can be shared across many requests over the lifetime of the application.
+* [[Preserving the Original Message]] - In case you need access to the user's original, untainted message (with capitalizations and symbols left intact), i.e. for use in an object macro.
 
 # RiveScript Snippets
 
