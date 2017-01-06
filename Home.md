@@ -8,6 +8,12 @@ This wiki will be a place for the community to share snippets and examples of ho
 
 See [[How to Contribute]] for guidelines on where you should put your update on this wiki.
 
+# Design Patterns
+
+These are universally good tips on how to structure your chatbot's code efficiently.
+
+* [[Make a Single Shared Bot Instance]] - Instead of writing an app that has to completely load your RiveScript bot from scratch on every request, consider using one shared global instance that can be shared across many requests over the lifetime of the application.
+
 # RiveScript Snippets
 
 * [[New User Interview]] - Program your bot to ask new users a series of questions (for their name, age, gender, etc.) upon first meeting them.
