@@ -98,3 +98,7 @@ JavaScript, being an asynchronous language, uses a callback with methods such as
 
 * [Flask JSON Server](https://github.com/aichaos/rivescript-python/tree/master/eg/json-server) - similar to the examples on this very page, this is a Flask app that makes a global RiveScript bot available to be shared between all requests.
 * [Twilio Bot](https://github.com/aichaos/rivescript-python/tree/master/eg/twilio) - this is perhaps a more realistic production use of a Flask server hosting a RiveScript bot.
+
+## Go
+
+* [JSON Server](https://github.com/aichaos/rivescript-go/tree/master/eg/json-server) - a "production-ready demo" JSON server.
