@@ -1,5 +1,7 @@
 Some useful code snippets for calling javascript functions
 
+## accessing uservars from JS
+
 extracting a specific user variable and returning a string
 note that `rs.getUservars` will return ALL variables for ALL users
 so you need to pass it a specific userId to filter with:
