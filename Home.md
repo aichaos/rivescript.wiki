@@ -24,4 +24,4 @@ If you're loading untrusted RiveScript source code into your bot (for example, y
 * [[New User Interview]] - Program your bot to ask new users a series of questions (for their name, age, gender, etc.) upon first meeting them.
 
 # JavaScript snippets
-* [Javascript-snippets#accessing-uservars-from-js](Accessing Uservars) 
+* [Accessing Uservars](Javascript-snippets#accessing-uservars-from-js) 
