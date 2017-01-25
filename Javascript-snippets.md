@@ -1,6 +1,8 @@
 Some useful code snippets for calling javascript functions
 
 extracting a specific user variable and returning a string
+note that `rs.getUservars` will return ALL variables for ALL users
+so you need to pass it a specific userId to filter with:
 
 ```
 > object whoami javascript
@@ -43,11 +45,13 @@ extracting a specific user variable and returning a string
 
 ```
 
-note this is basically the same as 
+note this is basically the same as inline RiveScript
 
 ```
-+ start
-* <get sex> == 1 => "you're a guy!"
+  + mysex
+  * <get sex> == 1 => you're male!
+  * <get sex> == 2 => you're female!
+  - I don't know if you're a boy or a girl or other!
 ```
 
 
