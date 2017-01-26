@@ -56,4 +56,9 @@ note this is basically the same as inline RiveScript
   - I don't know if you're a boy or a girl or other!
 ```
 
+see here for more docs:
+https://github.com/aichaos/rivescript-js/blob/master/docs/rivescript.md#string-currentuser-
+
+discussion
+https://github.com/aichaos/rivescript-js/issues/205#issuecomment-275042516
 
