@@ -6,6 +6,10 @@ This wiki is a place for the community to share snippets, tutorials, and example
 
 See [[How to Contribute]] for guidelines on where you should put your update on this wiki.
 
+# Architecture and Background
+
+* [[RiveScript's Original Niche]] - History about RiveScript's design decisions, how it was written during a 'simpler' time of chatbots and why it had difficulty adapting to modern Facebook Messenger style bots, and recommendations for those who want to use it for modern bot development.
+
 # Design Patterns
 
 These are universally good tips on how to structure your chatbot's code efficiently. These include programming language example sources for the application side of a RiveScript bot, but their lessons are applicable to all implementations of RiveScript.
@@ -24,4 +28,5 @@ If you're loading untrusted RiveScript source code into your bot (for example, y
 * [[New User Interview]] - Program your bot to ask new users a series of questions (for their name, age, gender, etc.) upon first meeting them.
 
 # JavaScript snippets
+
 * [Accessing Uservars](Javascript-snippets#accessing-uservars-from-js) 
