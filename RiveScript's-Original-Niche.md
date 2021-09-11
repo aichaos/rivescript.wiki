@@ -42,6 +42,8 @@ The [Python](https://github.com/aichaos/rivescript-python) and [Go](https://gith
 
 I left out the [JavaScript](https://github.com/aichaos/rivescript-js) port, as this one is going to be a lot harder than the rest. None of the RiveScript implementations were designed to work with asynchronous code, and that has worked out fine for most of them, but JavaScript is a heavily async programming language. Most session drivers that developers might want to use (e.g. MongoDB, MySQL) typically work asynchronously with a callback or promise system. More backstory and details about this in particular is available [on the rivescript-js wiki](https://github.com/aichaos/rivescript-js/wiki/Asynchronous-Support). I'm still working on finding a way to support this; see the [async label](https://github.com/aichaos/rivescript-js/issues?utf8=%E2%9C%93&q=label%3Aasync%20) on its GitHub Issues.
 
+**Update (Sept 11 2021):** the JavaScript edition of RiveScript since version 2.0.0 fully supports modern async/await features and there is a Redis example driver available and the ability to design your own driver interface too.
+
 ## Recommendations for Modern RiveScript Bots
 
 If you're making a RiveScript chatbot for a modern bot framework, you're probably best off writing your bot in Go, Python or Java, and using an alternative session driver for user variables rather than the default in-memory driver.
